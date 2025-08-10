@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>REgistarion form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
+    crossorigin="anonymous">
+  </head>
+  <body>
+
+
+
+    <nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="./logo.webp"  alt="Logo"  height="50" class="d-inline-block align-text-top">
+      
+    </a>
+    Registraion form
+  </div>
+</nav>
+ <div class="container m-4">
+
+    <div class="row">
+        <div class="col-md-5">
+<h5 class="text-center text-black  p-2">Register your details</h5>
+
+
+
+<form id="registration">
+
+<div class="form-group">
+    <input type="text" class="form-control mb-3" name="name" id="name" placeholder="Enter your name">
+</div>
+<div class="form-group">
+    <input type="text" class="form-control mb-3" name="email" id="email" placeholder="Enter your email">
+</div>
+<div class="form-group">
+    <input type="number" class="form-control mb-3" name="aadhar" id="aadhar" placeholder="Enter your Aadhar Card Number">
+</div>
+
+<div class="form-check form-check-inline mb-3">
+  <input type="radio" class="form-check-input" name="type" id="male" value="male">
+    <label for="form-check-label">Male</label>
+</div>
+<div class="form-check form-check-inline">
+  <input type="radio" class="form-check-input" name="type" id="female" value="female">
+    <label for="form-check-label">Female</label>
+</div>
+
+
+<div class="d-grid gap-2">
+  <button class="btn btn-success" type="submit">Submit</button>
+</div>
+</form>
+</div>
+
+<div class="col-md-7">
+<div id="showmessage"></div>
+  <h5 class="text-center bg-light text-dark p-2">View Details</h5>
+  <br>
+<div class="row">
+  <div class="col-md-7"></div>
+  <div class="col-md-5">
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+  </div>
+</div>
+<br>
+  <table class="table table-success">
+    <thead>
+      <tr>
+        <th scope="col">Name</th>
+        <th scope="col">Email</th>
+        <th scope="col">Aadhar</th>
+        <th scope="col">Gender</th>
+      </tr>
+    </thead>
+    <tbody id="tabelBody"></tbody>
+  </table>
+</div>
+
+
+        </div>
+        <div class="col-md-7"></div>
+    </div>
+ </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" 
+    crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
